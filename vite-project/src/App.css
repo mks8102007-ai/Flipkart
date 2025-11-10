@@ -1,0 +1,22 @@
+.home {
+  text-align: center;
+  margin-top: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.right-corner {
+  text-align: right;
+  margin-right: 50px;
+  font-weight: bold;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.msg {
+  color: green;
+  font-weight: bold;
+  margin-top: 10px;
+}
